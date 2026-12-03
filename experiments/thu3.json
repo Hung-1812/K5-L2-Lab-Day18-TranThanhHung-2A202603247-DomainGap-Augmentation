@@ -1,0 +1,14 @@
+{
+  "real": 1,
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Thêm lật ngang vì xe và người xuất hiện ở cả hai bên đường, kỳ vọng tăng recall khi ít ảnh thật.",
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {}
+}

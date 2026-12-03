@@ -1,0 +1,18 @@
+{
+  "real": 1,
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Chuyển màu ảnh synth theo histogram ảnh thật để thu hẹp domain gap về màu sắc.",
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "style": "hist",
+    "apply_to": "synth"
+  }
+}

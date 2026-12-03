@@ -1,0 +1,12 @@
+{
+  "real": 1,
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10,
+  "note": "Giảm synth còn 100 ảnh để ảnh thật chiếm tỉ lệ lớn hơn, kỳ vọng model ít lệch sang phong cách mô phỏng.",
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {}
+}
